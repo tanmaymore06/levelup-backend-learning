@@ -1,6 +1,7 @@
 from django.urls import path
-from .views import hello
+from .views import hello_view_inJSON, hello_view_inHttp
 
 urlpatterns = [
-    path("hello/", hello),   # Whenever this endpoint arrives in the api/ folder, route to the "hello" view function.
+    path("hello_view_inJSON/", hello_view_inJSON),   # Whenever this endpoint arrives in the api/ folder, route to the view function.
+    path("hello_view_inHttp/", hello_view_inHttp)
 ]
