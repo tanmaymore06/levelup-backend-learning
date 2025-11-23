@@ -55,7 +55,7 @@ ROOT_URLCONF = 'core.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        "DIRS": [BASE_DIR / "templates"],           # Hey Django, look for templates in the "templates" folder at the base project directory.
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
