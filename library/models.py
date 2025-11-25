@@ -20,6 +20,7 @@ class Book(models.Model):
   published_year = models.IntegerField()
   author = models.ForeignKey(Author, on_delete=models.CASCADE) # The 'on_delete=models.CASCADE' argument specifies that if the referenced Author is deleted, all associated Book records should also be deleted.
   categories = models.ForeignKey(Category, on_delete=models.CASCADE)
+  is_available = models.BooleanField(default=True) 
 
   def __str__(self):
     return self.title
